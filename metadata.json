@@ -1,0 +1,6 @@
+{
+  "name": "The Children's Place",
+  "description": "A compassionate child advocacy center landing page featuring donation forms, event announcements, and critical emergency reporting contacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
